@@ -1,0 +1,8 @@
+To release a new version of the application, several steps are to be followed:
+
+ * Ensure no critical issue remains opened, see [issues](https://github.com/pmartin/plop-reader/issues)
+ * Update `PLOP_VERSION_STR` and `PLOP_VERSION_NUM` in [`src/defines.h`](https://github.com/pmartin/plop-reader/blob/master/src/defines.h) + commit
+ * Build the app: `make clean && make`
+ * Create a sub-directory nammed as the version in `docs/releases/` and add+commit the binary there
+ * Create a new post in `docs/_posts/` to announce the new version, linking to the binary
+ * Tag the release: `git tag -a vX.Y.Z` and `git push --tags`
