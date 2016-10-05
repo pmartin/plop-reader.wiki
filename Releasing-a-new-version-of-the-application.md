@@ -8,4 +8,4 @@ To release a new version of the application, several steps are to be followed:
  * Update the following pages on the site:
     * [`docs/features.md`](https://github.com/pmartin/plop-reader/blob/master/docs/features.md)
     * [`docs/install.md`](https://github.com/pmartin/plop-reader/blob/master/docs/install.md)
- * Tag the release: `git tag -a vX.Y.Z` and `git push --tags`
+ * Tag the release: `git tag -a vX.Y.Z -m "Version X.Y.Z"` and `git push --tags`
